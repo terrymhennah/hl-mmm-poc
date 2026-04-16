@@ -1,0 +1,7 @@
+parameter,mean,std,hdi_94_lo,hdi_94_hi
+intercept,-0.1881,0.4671,-1.0249,0.483
+adstock_alpha,0.3787,0.1603,0.0867,0.6681
+saturation_lam,3.1931,2.1837,0.1276,7.2229
+saturation_beta,0.2562,0.3172,0.0,0.8189
+gamma_control,-0.0037,0.0766,-0.1447,0.1315
+y_sigma,0.042,0.0029,0.0363,0.0473
